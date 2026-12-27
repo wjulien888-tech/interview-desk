@@ -21,7 +21,7 @@ def pack(label, node, node_name, start, start_name, note, data):
             i.create_system, i.external_attr, i.compress_type = 3, (0o100000 | mode) << 16, zipfile.ZIP_DEFLATED
             z.writestr(i, body)
         body = start.read_bytes()
-        crlf = lambda b: b.replace(b'\n', b'\r\n')
+        crlf = lambda b: b.replace(b'\r\n', b'\n').replace(b'\n', b'\r\n')
         text = (PK / note).read_text('utf8') + (PK / '说明-通用.txt').read_text('utf8').replace('@DATA@', data)
         is_win = node_name.endswith('.exe')
         add(start_name, crlf(body) if is_win else body, 0o755)
