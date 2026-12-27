@@ -1,0 +1,21 @@
+{
+  "name": "interview-desk",
+  "version": "0.1.0",
+  "description": "线上面试资料台：用自己的大模型 API 生成面试资料库",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20.11"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0",
+    "mammoth": "^1.13.1",
+    "unpdf": "^3.1.0",
+    "zod": "^4.6.7"
+  }
+}
