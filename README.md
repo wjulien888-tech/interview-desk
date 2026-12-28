@@ -27,7 +27,6 @@ Poise 解决的就是远程面试时的文件查找问题：把所有资料整�
 ## 产品页面
 
 上传岗位 JD 和个人资料，就能生成一个线上面试页面。
-<img width="1219" height="810" alt="c91b0e43423ebba09ddd5f6f19e67464" src="https://github.com/user-attachments/assets/af1f12da-8722-4650-bcb4-ed1ca24fdfcf" />
 <img width="1834" height="1073" alt="1cad81aff1a04196458fd3c3d7f0e4af" src="https://github.com/user-attachments/assets/31edc9e3-21f8-4523-baec-d0a0e376f042" />
 
 
