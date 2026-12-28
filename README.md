@@ -78,7 +78,7 @@ Poise 解决的就是远程面试时的文件查找问题：把所有资料整�
 | 数字键 | 切换大类，连按同一个数字切换二级页 |
 | `/` | 搜索 |
 | 回车 | 打开选中的搜索结果 |
-<img width="1280" height="1371" alt="f023261004cc542013b5b4ab560acfc8" src="https://github.com/user-attachments/assets/82116d92-693c-4e54-a4a5-3034170c8988" />
+<img width="1316" height="1410" alt="f023261004cc542013b5b4ab560acfc8" src="https://github.com/user-attachments/assets/b4e5a080-f92d-4302-9dc1-3b390ddc242f" />
 
 
 
@@ -98,9 +98,6 @@ Poise 解决的就是远程面试时的文件查找问题：把所有资料整�
 ## 下一次面试：换个岗位，重新定制
 
 简历和项目资料上传一次就留在清单里。下一次面试，填好新的公司和岗位，传入新的 JD，勾选要用的历史文件就行。
-<img width="1067" height="926" alt="bf77fd49f61d340de08de1dbc50fb3ce" src="https://github.com/user-attachments/assets/9fcb82a8-f459-4c35-8d29-6e30ee0687f7" />
-
-
 
 Poise 会从新的 JD 里找出这个岗位最看重什么，再用你自己的经历，生成针对这个岗位的回答。提示词要求经历和数字只能来自你上传的资料，但模型仍然可能写错，**面试前请自己检查一遍**。
 
