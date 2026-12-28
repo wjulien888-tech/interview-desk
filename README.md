@@ -24,11 +24,11 @@ Poise 解决的就是远程面试时的文件查找问题：把所有资料整�
 | 面试中 | 在一堆文件里翻找 | 点标签，或者搜关键词 |
 | 面试后 | 凭记忆回想 | 上传录音文字稿，逐题分析 |
 
-## 面试页面
+## 产品页面
 
 上传岗位 JD 和个人资料，就能生成一个线上面试页面。
-<img width="830" height="552" alt="image" src="https://github.com/user-attachments/assets/43a8e016-16b4-4f82-98fc-4a7143a0b00a" />
-
+<img width="1219" height="810" alt="c91b0e43423ebba09ddd5f6f19e67464" src="https://github.com/user-attachments/assets/af1f12da-8722-4650-bcb4-ed1ca24fdfcf" />
+<img width="1834" height="1073" alt="1cad81aff1a04196458fd3c3d7f0e4af" src="https://github.com/user-attachments/assets/31edc9e3-21f8-4523-baec-d0a0e376f042" />
 
 
 ### 八个维度的回答标签页
@@ -51,7 +51,8 @@ Poise 解决的就是远程面试时的文件查找问题：把所有资料整�
 - **标题**：一眼看出这题讲什么
 - **红色关键词**：按讲述顺序排好的记忆点，忘词的时候照着往下说
 - **口播稿**：可以直接说出口的完整回答，并注明依据来自哪份资料
-<img width="830" height="466" alt="image" src="https://github.com/user-attachments/assets/69348376-35bc-4a85-959f-a681523ea085" />
+<img width="2276" height="1280" alt="6e67f7400eacfb6532fd8825cc228e0e" src="https://github.com/user-attachments/assets/e0db5dac-3e5e-4d05-b9f7-3b234170cdc7" />
+
 
 
 ### 交互方式
@@ -61,8 +62,8 @@ Poise 解决的就是远程面试时的文件查找问题：把所有资料整�
 - **顶端搜索**：输入关键词，点击结果直接跳到那一题。
 - **随时修改**：点“编辑”，在页面上直接改，也可以自己加题。
 - **字号可调**：点 A− 和 A+。
-<img width="702" height="752" alt="image" src="https://github.com/user-attachments/assets/f03b4008-0584-4e1b-ba32-bed09437726d" />
-<img width="700" height="750" alt="image" src="https://github.com/user-attachments/assets/c53e8b78-2217-4301-a670-ce21381bb226" />
+<img width="1280" height="1371" alt="e1fe60de65c0c5a2ce594389a44523fb" src="https://github.com/user-attachments/assets/300038c7-d25b-4874-a7fa-4b4644f4eeb4" />
+<img width="1280" height="1371" alt="c85bba4e10b6ffc55fad736fb3536143" src="https://github.com/user-attachments/assets/37eeb25c-a5a3-4b8c-86ca-f32cb4516a74" />
 
 
 ## 面试中：会议在左，答案在右
@@ -78,7 +79,8 @@ Poise 解决的就是远程面试时的文件查找问题：把所有资料整�
 | 数字键 | 切换大类，连按同一个数字切换二级页 |
 | `/` | 搜索 |
 | 回车 | 打开选中的搜索结果 |
-<img width="830" height="890" alt="image" src="https://github.com/user-attachments/assets/358f0414-1a10-4064-87c8-afcf700d22d6" />
+<img width="1280" height="1371" alt="f023261004cc542013b5b4ab560acfc8" src="https://github.com/user-attachments/assets/82116d92-693c-4e54-a4a5-3034170c8988" />
+
 
 
 ## 面后复盘
@@ -97,7 +99,8 @@ Poise 解决的就是远程面试时的文件查找问题：把所有资料整�
 ## 下一次面试：换个岗位，重新定制
 
 简历和项目资料上传一次就留在清单里。下一次面试，填好新的公司和岗位，传入新的 JD，勾选要用的历史文件就行。
-<img width="832" height="722" alt="image" src="https://github.com/user-attachments/assets/94a05e83-ec9a-4ce2-9b41-764154aa4d4a" />
+<img width="1067" height="926" alt="bf77fd49f61d340de08de1dbc50fb3ce" src="https://github.com/user-attachments/assets/9fcb82a8-f459-4c35-8d29-6e30ee0687f7" />
+
 
 
 Poise 会从新的 JD 里找出这个岗位最看重什么，再用你自己的经历，生成针对这个岗位的回答。提示词要求经历和数字只能来自你上传的资料，但模型仍然可能写错，**面试前请自己检查一遍**。
@@ -136,6 +139,8 @@ npm start
 | OpenAI 兼容 | 接口地址、Key、模型名称 | 仅 DeepSeek |
 | Anthropic 兼容 | 接口地址、Key、模型名称 | 仅 DeepSeek |
 | Claude 官方 | Key（默认模型 `claude-opus-5-6`） | 支持 |
+<img width="1267" height="719" alt="81f18ec61d5c199b10d617b36f1fb6fb" src="https://github.com/user-attachments/assets/c9124c01-23eb-44ff-93ff-a6c6ed1c95da" />
+
 
 - 不能联网的接口，可以把公司介绍粘贴到“项目资料”。
 - 用 Claude 官方时，凭据也可以来自 `ant auth login` 或环境变量 `ANTHROPIC_API_KEY`，ant CLI 见 https://platform.claude.com/docs/en/cli-sdks-libraries/cli/quickstart 。
