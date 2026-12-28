@@ -8,7 +8,7 @@
 
 > 还在开发中，功能和数据格式可能会变。程序界面里目前显示的名字是“面试资料台”，和 Poise 是同一个东西。
 
-## 为什么做 Poise
+## 做 Poise 的起源-用户痛点
 
 你是不是还在这样准备线上面试？
 
@@ -129,7 +129,7 @@ npm start
 - 用 Claude 官方时，凭据也可以来自 `ant auth login` 或环境变量 `ANTHROPIC_API_KEY`，ant CLI 见 https://platform.claude.com/docs/en/cli-sdks-libraries/cli/quickstart 。
 - 如果提示回答被截断，把“单次最长输出”调到服务商允许的上限。
 
-## 资料存在哪里
+## 资料存储位置
 
 都在 `data/`，包括简历、资料库和 API Key，已加入 `.gitignore`。把文件夹转发给别人之前，先删掉 `data/`。生成和复盘时，上传的资料会发送给你设置的模型接口。简历和项目资料另存一份在 `data/materials`，删除面试不会删掉它，要在准备页的清单里删除。删除的面试会移到 `data/trash`，重新生成前的旧资料库保存在对应的面试文件夹里。
 
