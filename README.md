@@ -61,8 +61,8 @@ Poise 解决的就是远程面试时的文件查找问题：把所有资料整�
 - **顶端搜索**：输入关键词，点击结果直接跳到那一题。
 - **随时修改**：点“编辑”，在页面上直接改，也可以自己加题。
 - **字号可调**：点 A− 和 A+。
-<img width="1280" height="1371" alt="e1fe60de65c0c5a2ce594389a44523fb" src="https://github.com/user-attachments/assets/300038c7-d25b-4874-a7fa-4b4644f4eeb4" />
-<img width="1280" height="1371" alt="c85bba4e10b6ffc55fad736fb3536143" src="https://github.com/user-attachments/assets/37eeb25c-a5a3-4b8c-86ca-f32cb4516a74" />
+<img width="1316" height="1410" alt="087b10be7bb07508f3e9b20bdeb6fdbe" src="https://github.com/user-attachments/assets/1b6d843d-530c-4d98-aaad-a2b153ec85c5" />
+<img width="1316" height="1410" alt="c9825ee98e575c51076796bb2cac9536" src="https://github.com/user-attachments/assets/8e27d1f8-8d7e-42d9-8e21-1924ce3a61ea" />
 
 
 ## 面试中：会议在左，答案在右
